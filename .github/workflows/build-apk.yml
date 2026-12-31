@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "voxelcraft-launcher-source.zip"
+      - "voxelcraft-launcher-fixes.patch"
       - ".github/workflows/build-apk.yml"
   workflow_dispatch:
 
@@ -30,6 +31,9 @@ jobs:
 
       - name: Extract Android project
         run: unzip -q voxelcraft-launcher-source.zip -d .
+
+      - name: Apply Kotlin source fixes
+        run: patch -p1 < voxelcraft-launcher-fixes.patch
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4

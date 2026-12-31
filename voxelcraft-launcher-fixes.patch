@@ -1,0 +1,48 @@
+--- a/voxelcraft-launcher/app/src/main/java/dev/voxelcraft/launcher/ui/screens/DashboardScreen.kt
++++ b/voxelcraft-launcher/app/src/main/java/dev/voxelcraft/launcher/ui/screens/DashboardScreen.kt
+@@ -12,7 +12,6 @@
+ import androidx.compose.foundation.layout.height
+ import androidx.compose.foundation.layout.padding
+ import androidx.compose.foundation.layout.size
+-import androidx.compose.foundation.layout.weight
+ import androidx.compose.foundation.rememberScrollState
+ import androidx.compose.foundation.shape.RoundedCornerShape
+ import androidx.compose.foundation.verticalScroll
+--- a/voxelcraft-launcher/app/src/main/java/dev/voxelcraft/launcher/ui/screens/InstancesScreen.kt
++++ b/voxelcraft-launcher/app/src/main/java/dev/voxelcraft/launcher/ui/screens/InstancesScreen.kt
+@@ -9,7 +9,6 @@
+ import androidx.compose.foundation.layout.fillMaxWidth
+ import androidx.compose.foundation.layout.padding
+ import androidx.compose.foundation.layout.size
+-import androidx.compose.foundation.layout.weight
+ import androidx.compose.foundation.rememberScrollState
+ import androidx.compose.foundation.shape.RoundedCornerShape
+ import androidx.compose.foundation.verticalScroll
+--- a/voxelcraft-launcher/app/src/main/java/dev/voxelcraft/launcher/ui/screens/ModsAndServersScreen.kt
++++ b/voxelcraft-launcher/app/src/main/java/dev/voxelcraft/launcher/ui/screens/ModsAndServersScreen.kt
+@@ -8,7 +8,6 @@
+ import androidx.compose.foundation.layout.fillMaxWidth
+ import androidx.compose.foundation.layout.padding
+ import androidx.compose.foundation.layout.size
+-import androidx.compose.foundation.layout.weight
+ import androidx.compose.foundation.rememberScrollState
+ import androidx.compose.foundation.shape.RoundedCornerShape
+ import androidx.compose.foundation.verticalScroll
+--- a/voxelcraft-launcher/app/src/main/java/dev/voxelcraft/launcher/ui/screens/SettingsAndToolsScreens.kt
++++ b/voxelcraft-launcher/app/src/main/java/dev/voxelcraft/launcher/ui/screens/SettingsAndToolsScreens.kt
+@@ -8,7 +8,6 @@
+ import androidx.compose.foundation.layout.fillMaxWidth
+ import androidx.compose.foundation.layout.padding
+ import androidx.compose.foundation.layout.size
+-import androidx.compose.foundation.layout.weight
+ import androidx.compose.foundation.rememberScrollState
+ import androidx.compose.foundation.shape.RoundedCornerShape
+ import androidx.compose.foundation.verticalScroll
+@@ -26,6 +25,7 @@
+ import androidx.compose.material3.RadioButton
+ import androidx.compose.material3.Slider
+ import androidx.compose.material3.Switch
++import androidx.compose.material3.Surface
+ import androidx.compose.material3.Text
+ import androidx.compose.material3.TextButton
+ import androidx.compose.runtime.Composable
